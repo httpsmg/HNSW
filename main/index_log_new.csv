@@ -1,0 +1,10 @@
+"exp","metric","method","cfg","build_s","size_mb"
+"A_metric","cosine","hnsw","hnsw_m16_efc64",6.84544,79.4140625
+"A_metric","ip","hnsw","hnsw_m16_efc64",3.7556,79.3671875
+"A_metric","l1","hnsw","hnsw_m16_efc64",7.805808,79.4375
+"A_metric","l2","hnsw","hnsw_m16_efc64",7.47666,79.3828125
+"B_params","l2","hnsw","hnsw_m16_efc200",18.833954,79.375
+"B_params","l2","hnsw","hnsw_m32_efc200",41.542889,98.046875
+"B_params","l2","hnsw","hnsw_m32_efc64",19.736529,98.046875
+"B_params","l2","hnsw","hnsw_m8_efc64",3.688117,71.03125
+"C_ivf","l2","ivfflat","ivfflat_l316",1.524556,53.6796875
